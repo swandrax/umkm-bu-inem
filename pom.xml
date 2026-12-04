@@ -23,7 +23,7 @@
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <mysql.version>9.0.0</mysql.version>
-        <zxing.version>3.5.3</zxing.version>
+        <zxing.version>3.5.4</zxing.version>
         <pdfbox.version>3.0.3</pdfbox.version>
         <poi.version>5.2.5</poi.version>
         <jjwt.version>0.12.6</jjwt.version>
